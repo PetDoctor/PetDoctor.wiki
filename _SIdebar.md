@@ -2,8 +2,6 @@
 ## 📅 Planning
 * [기획](기획)
 * [화면-설계서](화면-설계서)
-* Feature list
-* Demo
 
 
 ## 📖 명세서
